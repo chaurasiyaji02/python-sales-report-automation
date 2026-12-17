@@ -1,0 +1,33 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# OS generated clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated report/chart exports
+outputs/
+
+# Private interview study notes (do not push to GitHub)
+INTERVIEW_PREP.md
